@@ -1,0 +1,31 @@
+# ── Secrets (NEVER upload to GitHub) ──────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python virtual environment and byte-code cache ────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+
+# ── Uploaded private PDF files ─────────────────────────
+# Keep the folder structure but ignore every real PDF
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# ── Streamlit local secrets ────────────────────────────
+.streamlit/secrets.toml
+
+# ── OS and editor clutter ─────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
